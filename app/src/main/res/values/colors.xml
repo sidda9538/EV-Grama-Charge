@@ -1,0 +1,15 @@
+<resources>
+    <!-- Electric Blue + EV Green theme -->
+    <color name="ev_blue">#0B5FFF</color>
+    <color name="ev_blue_dark">#0847C9</color>
+    <color name="ev_green">#19C37D</color>
+    <color name="ev_green_dark">#0FA065</color>
+
+    <color name="badge_available">#1DB954</color>
+    <color name="badge_busy">#E53935</color>
+
+    <color name="text_primary">#0E1726</color>
+    <color name="text_secondary">#5C6B80</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="background">#F5F8FF</color>
+</resources>

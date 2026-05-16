@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">EV-Grama Charge</string>
+    <string name="role_user">Normal User</string>
+    <string name="role_host">Host</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="logout">Logout</string>
+    <string name="reserve_slot">Reserve Slot</string>
+    <string name="available">Available</string>
+    <string name="busy">Busy</string>
+    <string name="calculator">EV Range Calculator</string>
+    <string name="charging_minutes">Charging minutes</string>
+    <string name="calculate">Calculate</string>
+</resources>

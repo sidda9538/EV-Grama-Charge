@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+local.properties
+*.iml
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firebase
+app/google-services.json
+
+# Keystore
+*.jks
+*.keystore
